@@ -1,0 +1,6 @@
+interface:
+  display_name: "ATLAS Dataset Nomenclature"
+  short_description: "Decode, build and validate ATLAS dataset names"
+  default_prompt: "Use $atlas-dataset-nomenclature to explain this ATLAS dataset name and its AMI tags."
+policy:
+  allow_implicit_invocation: true
